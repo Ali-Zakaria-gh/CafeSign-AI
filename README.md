@@ -11,6 +11,26 @@ The platform includes dedicated, role-protected screens for **Customers**, **Cas
 
 ---
 
+## Screenshots
+
+### Customer Experience — Home & Touch Menu
+![Home Page — buna bet](docs/screenshots/home.jpg)
+
+![Specialty Coffee & Cinnabon Menu](docs/screenshots/menu.jpg)
+
+### Client-Side AI — Order with American Sign Language (ASL)
+![Order with Sign Language & Visual ASL Guide](docs/screenshots/sign-order.jpg)
+
+### Live Order Tracking & Digital Receipt
+![Live Preparation Stepper & Digital Receipt](docs/screenshots/order-tracking.jpg)
+
+### Staff Operations — Cashier Terminal & Kitchen Display (KDS)
+![Cashier Counter Terminal](docs/screenshots/cashier-terminal.jpg)
+
+![Barista & Kitchen Display (Dark KDS)](docs/screenshots/kitchen-kds.jpg)
+
+---
+
 ## 1. Client-Side AI & Hybrid Rule Engine
 
 All computer vision and deep learning inference runs strictly in the user's browser using **MediaPipe Hands** and **TensorFlow.js**:
