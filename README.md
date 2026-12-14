@@ -29,6 +29,11 @@ The platform includes dedicated, role-protected screens for **Customers**, **Cas
 
 ![Barista & Kitchen Display (Dark KDS)](docs/screenshots/kitchen-kds.jpg)
 
+### Admin Panel — Operations Overview & Menu Manager
+![Admin Operations Overview & Analytics](docs/screenshots/admin-overview.jpg)
+
+![Admin Menu & Catalog Management](docs/screenshots/admin-menu.jpg)
+
 ---
 
 ## 1. Client-Side AI & Hybrid Rule Engine
