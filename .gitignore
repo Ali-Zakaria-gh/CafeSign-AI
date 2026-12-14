@@ -1,0 +1,25 @@
+# Environment & Local Configuration
+config/config.local.php
+config/config.infinityfree.php
+
+# Storage & Logs
+storage/logs/*.log
+storage/cache/*
+storage/sessions/*
+storage/rate_limits/*
+public/uploads/menu/*
+!storage/logs/.gitkeep
+!storage/cache/.gitkeep
+!public/uploads/.htaccess
+
+# Local demo credentials (never commit plaintext passwords)
+database/seeds/DEMO_ACCOUNTS.md
+
+# System & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.bak

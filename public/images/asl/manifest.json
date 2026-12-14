@@ -1,0 +1,135 @@
+﻿{
+    "source":  "Synthetic ASL Alphabet",
+    "letters":  {
+                    "A":  {
+                              "thumb":  "public/images/asl/thumb/A.jpg",
+                              "large":  "public/images/asl/large/A.jpg",
+                              "moves":  false
+                          },
+                    "B":  {
+                              "thumb":  "public/images/asl/thumb/B.jpg",
+                              "large":  "public/images/asl/large/B.jpg",
+                              "moves":  false
+                          },
+                    "C":  {
+                              "thumb":  "public/images/asl/thumb/C.jpg",
+                              "large":  "public/images/asl/large/C.jpg",
+                              "moves":  false
+                          },
+                    "D":  {
+                              "thumb":  "public/images/asl/thumb/D.jpg",
+                              "large":  "public/images/asl/large/D.jpg",
+                              "moves":  false
+                          },
+                    "E":  {
+                              "thumb":  "public/images/asl/thumb/E.jpg",
+                              "large":  "public/images/asl/large/E.jpg",
+                              "moves":  false
+                          },
+                    "F":  {
+                              "thumb":  "public/images/asl/thumb/F.jpg",
+                              "large":  "public/images/asl/large/F.jpg",
+                              "moves":  false
+                          },
+                    "G":  {
+                              "thumb":  "public/images/asl/thumb/G.jpg",
+                              "large":  "public/images/asl/large/G.jpg",
+                              "moves":  false
+                          },
+                    "H":  {
+                              "thumb":  "public/images/asl/thumb/H.jpg",
+                              "large":  "public/images/asl/large/H.jpg",
+                              "moves":  false
+                          },
+                    "I":  {
+                              "thumb":  "public/images/asl/thumb/I.jpg",
+                              "large":  "public/images/asl/large/I.jpg",
+                              "moves":  false
+                          },
+                    "J":  {
+                              "thumb":  "public/images/asl/thumb/J.jpg",
+                              "large":  "public/images/asl/large/J.jpg",
+                              "moves":  true
+                          },
+                    "K":  {
+                              "thumb":  "public/images/asl/thumb/K.jpg",
+                              "large":  "public/images/asl/large/K.jpg",
+                              "moves":  false
+                          },
+                    "L":  {
+                              "thumb":  "public/images/asl/thumb/L.jpg",
+                              "large":  "public/images/asl/large/L.jpg",
+                              "moves":  false
+                          },
+                    "M":  {
+                              "thumb":  "public/images/asl/thumb/M.jpg",
+                              "large":  "public/images/asl/large/M.jpg",
+                              "moves":  false
+                          },
+                    "N":  {
+                              "thumb":  "public/images/asl/thumb/N.jpg",
+                              "large":  "public/images/asl/large/N.jpg",
+                              "moves":  false
+                          },
+                    "O":  {
+                              "thumb":  "public/images/asl/thumb/O.jpg",
+                              "large":  "public/images/asl/large/O.jpg",
+                              "moves":  false
+                          },
+                    "P":  {
+                              "thumb":  "public/images/asl/thumb/P.jpg",
+                              "large":  "public/images/asl/large/P.jpg",
+                              "moves":  false
+                          },
+                    "Q":  {
+                              "thumb":  "public/images/asl/thumb/Q.jpg",
+                              "large":  "public/images/asl/large/Q.jpg",
+                              "moves":  false
+                          },
+                    "R":  {
+                              "thumb":  "public/images/asl/thumb/R.jpg",
+                              "large":  "public/images/asl/large/R.jpg",
+                              "moves":  false
+                          },
+                    "S":  {
+                              "thumb":  "public/images/asl/thumb/S.jpg",
+                              "large":  "public/images/asl/large/S.jpg",
+                              "moves":  false
+                          },
+                    "T":  {
+                              "thumb":  "public/images/asl/thumb/T.jpg",
+                              "large":  "public/images/asl/large/T.jpg",
+                              "moves":  false
+                          },
+                    "U":  {
+                              "thumb":  "public/images/asl/thumb/U.jpg",
+                              "large":  "public/images/asl/large/U.jpg",
+                              "moves":  false
+                          },
+                    "V":  {
+                              "thumb":  "public/images/asl/thumb/V.jpg",
+                              "large":  "public/images/asl/large/V.jpg",
+                              "moves":  false
+                          },
+                    "W":  {
+                              "thumb":  "public/images/asl/thumb/W.jpg",
+                              "large":  "public/images/asl/large/W.jpg",
+                              "moves":  false
+                          },
+                    "X":  {
+                              "thumb":  "public/images/asl/thumb/X.jpg",
+                              "large":  "public/images/asl/large/X.jpg",
+                              "moves":  false
+                          },
+                    "Y":  {
+                              "thumb":  "public/images/asl/thumb/Y.jpg",
+                              "large":  "public/images/asl/large/Y.jpg",
+                              "moves":  false
+                          },
+                    "Z":  {
+                              "thumb":  "public/images/asl/thumb/Z.jpg",
+                              "large":  "public/images/asl/large/Z.jpg",
+                              "moves":  true
+                          }
+                }
+}

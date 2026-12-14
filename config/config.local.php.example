@@ -1,0 +1,21 @@
+<?php
+/**
+ * CafeSign - Local / Production Override Example
+ *
+ * Copy this file to config/config.local.php (gitignored) and fill in your
+ * XAMPP or InfinityFree database credentials.
+ */
+
+return [
+    'app' => [
+        'env'   => 'production', // 'development' or 'production'
+        'debug' => false,
+    ],
+    'db' => [
+        'host'     => 'sqlXXX.infinityfree.com',
+        'port'     => 3306,
+        'dbname'   => 'if0_XXXXXXX_cafesign',
+        'user'     => 'if0_XXXXXXX',
+        'password' => 'YOUR_DB_PASSWORD',
+    ],
+];
