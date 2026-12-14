@@ -1,5 +1,7 @@
 # CafeSign × buna bet: Smart ASL Cafe Ordering Web System
 
+**Live Demo:** [https://cafesign-ai.10001mb.com/](https://cafesign-ai.10001mb.com/)
+
 > **Track:** Hearing Impairment and Speech Difficulties  
 > **Course:** Selected Topics in Computer Science, King Faisal University (CCSIT)  
 > **Case Study:** **buna bet (بُنا بيت)** — Specialty Coffee & Cinnabon, Al-Ahsa  
